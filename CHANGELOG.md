@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03
+### Changed
+- Updated `publishing` closure for gradle 9
+
 ## 2024-12-28
 ### Changed
 - Upgraded checkstyle to `10.21.0`
