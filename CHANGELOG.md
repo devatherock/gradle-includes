@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04
+### Changed
+- Updated snapshot publishing url, due to `oss.sonatype.org` sunset
+
 ## 2026-12-03
 ### Changed
 - Updated `publishing` closure for gradle 9
