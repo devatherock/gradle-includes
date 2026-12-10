@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10
+### Changed
+- Upgraded jacoco to `0.8.13`, for Java 25 support
+
 ## 2026-12-04
 ### Changed
 - Updated snapshot publishing url, due to `oss.sonatype.org` sunset

@@ -2,7 +2,7 @@ apply from: "${getPropertyValue('gradle.includes.location', 'https://raw.githubu
 
 if(project.plugins.findPlugin('jacoco')) {
     jacoco {
-        toolVersion = getPropertyValue('jacoco.version', '0.8.9')
+        toolVersion = getPropertyValue('jacoco.version', '0.8.13')
     }
 
     jacocoTestReport {
